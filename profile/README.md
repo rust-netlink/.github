@@ -19,6 +19,8 @@ If you seeking crates to communication with linux netlink, please try:
 - The [`nl-fou`][nl-fou] crate provides FOU (foo over UDP) netlink protocol
 - The [`nl-l2tp`][nl-l2tp] crate provides L2TP netlink protocol
 - The [`nl-macsec`][nl-macsec] crate provides MACsec netlink protocol
+- The [`nl-udev`][nl-udev] crate provides an asynchronous client for monitoring
+  udev events
 
 If you seeking crates to parsing or emitting netlink packet, please try:
 
@@ -139,6 +141,7 @@ are building, and the support they provide.
 [nl-fou]: https://github.com/rust-netlink/nl-fou
 [nl-l2tp]: https://github.com/rust-netlink/nl-l2tp
 [nl-macsec]: https://github.com/rust-netlink/nl-macsec
+[nl-udev]: https://github.com/rust-netlink/nl-udev
 [netlink-packet-fou]: https://github.com/rust-netlink/netlink-packet-fou
 [netlink-packet-l2tp]: https://github.com/rust-netlink/netlink-packet-l2tp
 [netlink-packet-macsec]: https://github.com/rust-netlink/netlink-packet-macsec
